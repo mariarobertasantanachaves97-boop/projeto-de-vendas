@@ -1,0 +1,20 @@
+# Notas pessoais de trabalho
+CLAUDE.md
+.claude/
+
+# Segredos e dados locais
+.env
+.env.*
+!.env.example
+segredos/
+dados/
+*.db
+*.sqlite*
+*.csv
+
+# Gerados
+node_modules/
+dist/
+coverage/
+*.log
+*.tsbuildinfo
