@@ -19,7 +19,9 @@ Divulgar ofertas à mão toma tempo: achar o produto, gerar o link, escrever o t
 
 ## Como ver
 
-Baixe o arquivo [`referencia/modelo.html`](referencia/modelo.html) e abra no navegador. Não precisa instalar nada. Funciona no computador e no celular.
+**[Abrir o modelo no navegador](https://mariarobertasantanachaves97-boop.github.io/projeto-de-vendas/)**
+
+Não precisa instalar nada. Funciona no computador e no celular, com dados de exemplo.
 
 ## Próximas etapas
 
